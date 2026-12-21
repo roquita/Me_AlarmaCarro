@@ -1,0 +1,11 @@
+[project]
+name = "alarmacarro"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ollama>=0.6.5",
+    "opencv-contrib-python>=5.1.0.95",
+    "ultralytics>=8.4.250",
+]
